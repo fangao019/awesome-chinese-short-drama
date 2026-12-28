@@ -37,6 +37,10 @@ A curated list of Chinese vertical short-drama (微短剧 / mini-drama) platform
 - **竖屏剧**：原生 9:16 构图的剧集，与传统横屏剧在分镜与节奏上差异明显。
 - **剧情共创**：观众参与剧情走向讨论、影响后续内容的互动形式。
 
+## 补充阅读
+
+- [Shortools：从短剧广告查找剧名与官方观看入口](https://shortools.com/guides/find-short-drama-from-ad/)（英文）整理了截图、台词、账号和平台信息的交叉核对方法。
+
 ## 贡献
 
 欢迎补充更多中文短剧平台与资源，提 Issue 或 PR 即可。
